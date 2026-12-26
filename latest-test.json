@@ -1,0 +1,8 @@
+{
+  "packageName": "com.aistudio.traillab.xrkmpq",
+  "versionName": "1.0.2",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/nabilo154-droid/TrailLab-Releases/releases/download/test-updater-v1.0.2/TrailLab-v1.0.2-build3-e2e-test.apk",
+  "sha256": "68fd6553ef3c8c74135f8a3a8a34679d829809a066a0071f50e4a5b000dcbd1c",
+  "releaseNotes": "Isolated updater E2E test. Not a production release."
+}
